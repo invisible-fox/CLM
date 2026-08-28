@@ -1,0 +1,10 @@
+# Binaries
+*.exe
+
+# Runtime output
+mocksrv.out
+mocksrv.err
+
+# OS
+.DS_Store
+Thumbs.db
